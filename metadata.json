@@ -1,0 +1,6 @@
+{
+  "name": "MedVault",
+  "description": "Clinical medical guides library with specialty organization, fast acronym search, saved guides, Google Drive 6-hour sync, and a built-in PDF reader.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
